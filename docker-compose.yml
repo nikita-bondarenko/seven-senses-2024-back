@@ -1,0 +1,32 @@
+services:
+  mysql:
+    image: mysql:5.7          # Или другая нужная версия: 5.7, 8.0 и т.д.
+    container_name: seven-senses-mysql
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: 5b7de276202ead84
+      MYSQL_DATABASE: 7senses
+      MYSQL_USER: 7senses
+      MYSQL_PASSWORD: kiydLZLmhFcf444F
+    volumes:
+      - ./mysql:/var/lib/mysql
+    networks:
+      - traefik_net
+  wordpress:
+    image: wordpress:latest
+    container_name: seven-senses-admin
+    restart: always
+  
+    # Открываем порт 8080 на хосте,
+    # который будет маппиться на 80 внутри контейнера (Apache)
+    # "Монтируем" вашу локальную папку в /var/www/html
+    volumes:
+      - ./wordpress:/var/www/html
+    depends_on:
+      - mysql
+    networks:
+      - traefik_net
+networks:
+  traefik_net:
+    name: "traefik_traefik_net"  # или какое имя у вас реально в Docker
+    external: true

@@ -1,0 +1,76 @@
+********************************************************************************
+DUPLICATOR-LITE PACKAGE-LOG: 25.04.2024 05:16
+NOTICE: Do NOT post to public sites or forums 
+********************************************************************************
+VERSION:	1.5.8.1
+WORDPRESS:	6.5.2
+PHP INFO:	7.4.33 | SAPI: fpm-fcgi
+SERVER:		nginx/1.21.4 
+PHP TIME LIMIT: (0) no time limit imposed 
+PHP MAX MEMORY: 4294967296 (128M default) 
+MEMORY STACK: 4.5MB
+
+********************************************************************************
+DATABASE:
+********************************************************************************
+BUILD MODE:   PHP(query limit - 100)
+MYSQLTIMEOUT: 5000
+MYSQLDUMP:    Not Supported
+TABLES: total:20 | filtered:0 | create:20
+FILTERED: []
+SQL CREATED: 20240327_7sensesadmin_8bddcdd4c61a3db53340_20240425051626_database.sql
+SQL FILE SIZE: 1.35MB (1410679)
+SQL FILE TIME: 2024-04-25 05:16:33
+SQL RUNTIME: 0.16 sec.
+
+********************************************************************************
+ARCHIVE (ZIP):
+********************************************************************************
+ARCHIVE DIR:  /www/wwwroot/lsl-test.bart-group.com
+ARCHIVE FILE: 20240327_7sensesadmin_8bddcdd4c61a3db53340_20240425051626_archive.zip
+FILTERS: *OFF*
+DIRS:
+	not set
+FILES:
+	not set
+EXTS:  not set
+----------------------------------------
+COMPRESSING
+SIZE:	118.78MB
+STATS:	Dirs 1,023 | Files 6,391
+SQL ADDED: 20240327_7sensesadmin_8bddcdd4c61a3db53340_20240425051626_database.sql
+ZipArchive Object
+(
+    [status] => 0
+    [statusSys] => 0
+    [numFiles] => 7414
+    [filename] => /www/wwwroot/lsl-test.bart-group.com/wp-content/backups-dup-lite/tmp/20240327_7sensesadmin_8bddcdd4c61a3db53340_20240425051626_archive.zip
+    [comment] => 
+)
+
+FILE ADDED TO ZIP: 7413
+COMPRESSION RESULT: '1'
+COMPRESSED SIZE: 43.76MB
+ARCHIVE RUNTIME: 9.31 sec.
+MEMORY STACK: 6.5MB
+building installer
+[PHP ERR][WARN] MSG:is_readable(): open_basedir restriction in effect. File(/dev/urandom) is not within the allowed path(s): (/www/wwwroot/lsl-test.bart-group.com/:/tmp/) [CODE:2|FILE:/www/wwwroot/lsl-test.bart-group.com/wp-content/plugins/duplicator/classes/class.password.php|LINE:65]
+do_action('wp_ajax_duplicator_package_build'), WP_Hook->do_action, WP_Hook->apply_filters, duplicator_package_build, DUP_Package->runZipBuild, DUP_Installer->build, DUP_Installer->create_enhanced_installer_files, DUP_Installer->create_archive_config_file, DUP_PasswordHash->HashPassword, DUP_PasswordHash->get_random_bytes, is_readable, DUP_Handler::error, DUP_Handler::getMessage
+ПРОВЕРКА АРХИВА НА ЦЕЛОСТНОСТЬ: ПРОЙДЕНА
+
+********************************************************************************
+INTEGRITY CHECKS:
+********************************************************************************
+SQL FILE: 1.35MB
+INSTALLER FILE: 73.48KB
+ARCHIVE FILE: 45.65MB 
+ОЖИДАЕМОЕ КОЛИЧЕСТВО ФАЙЛОВ/КАТОЛОГ: 7,414
+ФАКТИЧЕСКОЕ КОЛИЧЕСТВО ФАЙЛОВ/КАТАЛОГОВ: 7,413
+ТЕСТ ЛОГИКИ АРХИВА: Пройден
+
+********************************************************************************
+RECORD ID:[2]
+TOTAL PROCESS RUNTIME: 10.31 sec.
+PEAK PHP MEMORY USED: 10.5MB
+DONE PROCESSING => 20240327_7sensesadmin 25.04.2024 05:16
+
